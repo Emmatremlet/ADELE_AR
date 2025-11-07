@@ -1,0 +1,40 @@
+# ============================================
+# Unity generated files
+# ============================================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+Packages/com.unity.package-manager/
+
+# ============================================
+# OS files
+# ============================================
+.DS_Store
+Thumbs.db
+
+# ============================================
+# IDE specific
+# ============================================
+.vscode/
+.idea/
+*.sln
+*.csproj
+*.unityproj
+*.pidb
+*.user
+*.booproj
+
+# ============================================
+# Autres fichiers Unity inutiles sur GitHub
+# ============================================
+*.stackdump
+*.bak
+*.tmp
+*.svd
+*.pdb
+*.mdb
