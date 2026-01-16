@@ -18,6 +18,8 @@ public class VegetationScatter : MonoBehaviour
     public int bushCount = 100;
     public GameObject[] rockPrefabs;
     public int rockCount = 3;
+    public GameObject[] birdPrefabs;
+    public int birdCount = 10;
 
     [Header("Randomization")]
     public Vector2 scaleRange = new Vector2(10f, 20f);
@@ -75,6 +77,26 @@ public class VegetationScatter : MonoBehaviour
         go.isStatic = true;
     }
 
+    void SpawnBird(GameObject prefab)
+    {
+        var pos = RandomPos();
+        int guard = 0;
+        while (IsInLake(pos) && guard++ < 100)
+            pos = RandomPos();
+
+        var go = Instantiate(
+            prefab,
+            pos,
+            Quaternion.Euler(0f, Random.Range(0f, 360f), 0f),
+            generated
+        );
+
+        float s = Random.Range(scaleRange.x, scaleRange.y);
+        go.transform.localScale = new Vector3(s, s, s);
+
+        go.isStatic = false;
+    }
+
     [ContextMenu("Scatter Vegetation")]
     public void Scatter()
     {
@@ -95,5 +117,8 @@ public class VegetationScatter : MonoBehaviour
 
         for (int i = 0; i < rockCount && rockPrefabs.Length > 0; i++)
             Spawn(rockPrefabs[Random.Range(0, rockPrefabs.Length)]);
+        
+         for (int i = 0; i < birdCount && birdPrefabs.Length > 0; i++)
+            SpawnBird(birdPrefabs[Random.Range(0, birdPrefabs.Length)]);
     }
 }
