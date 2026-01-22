@@ -1,5 +1,6 @@
 {
   "dependencies": {
+    "com.cqf.urpvolumetricfog": "https://github.com/CristianQiu/Unity-URP-Volumetric-Light.git",
     "com.meta.xr.sdk.all": "83.0.1",
     "com.unity.cinemachine": "2.10.3",
     "com.unity.collab-proxy": "2.10.0",
@@ -21,7 +22,7 @@
     "com.unity.xr.hands": "1.7.2",
     "com.unity.xr.interaction.toolkit": "3.1.2",
     "com.unity.xr.management": "4.5.1",
-    "com.unity.xr.oculus": "4.5.2",
+    "com.unity.xr.openxr": "1.14.3",
     "com.unity.modules.ai": "1.0.0",
     "com.unity.modules.androidjni": "1.0.0",
     "com.unity.modules.animation": "1.0.0",
