@@ -7,6 +7,9 @@
 [Ll]ogs/
 [Mm]emoryCaptures/
 UserSettings/
+TempAssembly.dll
+*.dll
+
 
 # Keep these (do NOT ignore)
 # Assets/
